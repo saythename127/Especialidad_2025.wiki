@@ -1,1 +1,1 @@
-Welcome to the Especialidad_2025 wiki!
+# **_CARPETAS VIRTUALES DE LAS MATERIAS DE LA ESPECIALIDAD_**
