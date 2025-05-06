@@ -8,3 +8,6 @@
 ***
 ## **_Clase del 22/04_**
 * ### _[Binario (4 bits)](https://docs.google.com/document/d/19Zk2WEyYmCTOfG2EFo5Rl_f2NqPQ7_OCib8H-8EjVKs/edit?tab=t.qt0p84u1yb2j)_
+***
+## **_Clase del 06/05_**
+## **_Ley de Ohm_**
