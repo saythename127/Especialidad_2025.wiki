@@ -5,7 +5,7 @@
 
 ***
 ## **_Códigos trabajados en Robotica_**
-[Registro en docs](https://docs.google.com/document/d/1fKLonnxOZ6VlZSuHnTiYmcO_lsDmvUpApXtWJ8DauEE/edit?tab=t.r0v0oex4xn0r)
+> ## _[Registro en docs](https://docs.google.com/document/d/1fKLonnxOZ6VlZSuHnTiYmcO_lsDmvUpApXtWJ8DauEE/edit?tab=t.r0v0oex4xn0r)_
 
 ***
 ## 28/05/25
