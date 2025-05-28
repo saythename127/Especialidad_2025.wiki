@@ -9,3 +9,8 @@
 **_[Código para SOS con variables](https://docs.google.com/document/d/1fKLonnxOZ6VlZSuHnTiYmcO_lsDmvUpApXtWJ8DauEE/edit?tab=t.0)_**
 #### _dot=punto_
 #### _dash=linea_
+
+***
+## 23/04/25
+### [Write Brightness]
+**_[Código para AnalogWrite](https://docs.google.com/document/d/1fKLonnxOZ6VlZSuHnTiYmcO_lsDmvUpApXtWJ8DauEE/edit?tab=t.3s5ohoon8l1q)_**
