@@ -14,3 +14,8 @@
 ## 23/04/25
 ### [Write Brightness]
 **_[Código para AnalogWrite](https://docs.google.com/document/d/1fKLonnxOZ6VlZSuHnTiYmcO_lsDmvUpApXtWJ8DauEE/edit?tab=t.3s5ohoon8l1q)_**
+
+***
+## 28/05/25
+### [Logo! En la gestión inteligente de los recursos]
+### **¡Concurso!**
